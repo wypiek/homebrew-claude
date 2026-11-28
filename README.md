@@ -7,6 +7,8 @@ This is a fork of [FrankieFms/homebrew-t3code](https://github.com/FrankieFms/hom
 the T3 Code theme, with a version added for Claude Code sessions in the Claude desktop and
 mobile apps.
 
+Mirror for the project: [Click here](https://git.twitter.democrat/m5rcel/homebrew-claude)
+
 ![Homebrew Channel theme preview](assets/previews/homebrew-default.png)
 
 [Watch the bubbles move](https://github.com/user-attachments/assets/86e67ddb-d4e9-418d-bb89-1a16cfbeafbb)
